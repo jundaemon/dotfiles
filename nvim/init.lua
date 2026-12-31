@@ -7,6 +7,10 @@ if vim.fn.executable("rg") == 1 then
 	vim.opt.grepformat = "%f:%l:%c:%m"
 end
 
+-- theme
+vim.pack.add({ "https://github.com/scozu/karasu" })
+require("karasu").setup({ mode = "snow" })
+
 -- inline completion
 vim.pack.add({
 	{ src = "https://github.com/saghen/blink.cmp", version = "v1.10.2" },
