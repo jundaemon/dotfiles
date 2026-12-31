@@ -1,0 +1,5 @@
+/*
+!.gitignore
+!ghostty/
+!nvim/
+nvim/nvim-pack-lock.json

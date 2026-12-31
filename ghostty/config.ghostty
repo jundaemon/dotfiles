@@ -1,0 +1,5 @@
+theme = Karasu Snow
+maximize = true
+keybind = ctrl+shift+d=new_split:down
+keybind = ctrl+shift+r=new_split:right
+keybind = ctrl+shift+m=goto_split:previous
